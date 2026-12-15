@@ -117,6 +117,7 @@ jobs:
       # ---- Collect everything ----
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: pkg-${{ matrix.name }}
           path: |
             *.tar.gz
